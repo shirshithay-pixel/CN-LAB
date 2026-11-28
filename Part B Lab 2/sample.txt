@@ -1,3 +1,0 @@
-Hello!
-This is my first TCP client-server program.
-File transfer is successful.
